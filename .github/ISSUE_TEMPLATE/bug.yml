@@ -1,0 +1,41 @@
+name: Report a problem
+description: Something doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Never paste real passwords, keys or setup codes. For a security
+        problem, use the private report in the Security tab instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: How to repeat it
+      description: The shortest code, command or steps that show the problem.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version of the package, app or tool.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: The system or browser and, for a library, the SDK version and how you compile.
+      placeholder: Windows 11, Dart 3.14, AOT
+  - type: textarea
+    id: source
+    attributes:
+      label: Where the expected result comes from
+      description: For a wrong hash, encoding or ciphertext, link the specification or name the other implementation you compared with.

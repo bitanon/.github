@@ -1,0 +1,11 @@
+name: Ask a question
+description: You need help using a project, or the docs don't answer something.
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you're trying to do, and what you've tried so far. Never paste real passwords, keys or setup codes.
+    validations:
+      required: true
